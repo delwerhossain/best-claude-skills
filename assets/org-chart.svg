@@ -31,5 +31,5 @@
   <rect x="20"  y="296" width="230" height="48" rx="10" fill="#2ea043"/><text x="135" y="325" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🤝 Sales</text>
   <rect x="270" y="296" width="230" height="48" rx="10" fill="#6e7681"/><text x="385" y="325" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🔒 Security &amp; DevOps</text>
   <rect x="520" y="296" width="230" height="48" rx="10" fill="#bc8cff"/><text x="635" y="325" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">📦 Product</text>
-  <rect x="770" y="296" width="230" height="48" rx="10" fill="#30363d"/><text x="885" y="325" text-anchor="middle" fill="#c9d1d9" font-size="14" font-weight="600">➕ Bigger lists</text>
+  <rect x="770" y="296" width="230" height="48" rx="10" fill="#e3b341"/><text x="885" y="325" text-anchor="middle" fill="#1a1000" font-size="14" font-weight="600">🧰 Productivity</text>
 </svg>

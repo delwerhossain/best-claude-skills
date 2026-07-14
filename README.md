@@ -15,7 +15,7 @@ A curated, open-source directory of the best [Claude](https://claude.com) & AI a
 <p>
   <a href="https://github.com/delwerhossain/best-claude-skills/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/delwerhossain/best-claude-skills?style=flat"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
-  <img alt="Sectors" src="https://img.shields.io/badge/Sectors-11-blueviolet.svg">
+  <img alt="Sectors" src="https://img.shields.io/badge/Sectors-12-blueviolet.svg">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-orange.svg"></a>
 </p>
 
@@ -44,6 +44,9 @@ A curated, open-source directory of the best [Claude](https://claude.com) & AI a
     <td align="center"><a href="#sales"><b>🤝<br>Sales</b></a></td>
     <td align="center"><a href="#security--devops"><b>🔒<br>Security/DevOps</b></a></td>
     <td align="center"><a href="#product"><b>📦<br>Product</b></a></td>
+    <td align="center"><a href="#productivity--meta"><b>🧰<br>Productivity</b></a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="#bigger-lists"><b>➕<br>Bigger lists</b></a></td>
   </tr>
 </table>
@@ -82,6 +85,7 @@ _UI, UX, and brand craft._
 | **[shadcn/ui](https://github.com/shadcn-ui/ui)** | Component system + skill for accessible, themeable interfaces. | ![](https://img.shields.io/github/stars/shadcn-ui/ui?style=flat&label=) |
 | **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design intelligence: 50+ styles, 161 palettes, font pairings, UX rules. | ![](https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat&label=) |
 | **[Taste](https://github.com/Leonxlnx/taste-skill)** | Adjustable "premium, anti-slop, motion-first" frontend design suite. | ![](https://img.shields.io/github/stars/Leonxlnx/taste-skill?style=flat&label=) |
+| **[impeccable](https://github.com/pbakaus/impeccable)** | Design-vocabulary layer that kills "AI slop" — 23 commands, 46 detector rules. | ![](https://img.shields.io/github/stars/pbakaus/impeccable?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
@@ -208,6 +212,21 @@ _Discovery, roadmaps, and operations._
 |---|---|---|
 | **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** | 355 skills — product, ops, C-level advisory, compliance, research. | ![](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=flat&label=) |
 | **[Product Manager Skills](https://github.com/deanpeters/Product-Manager-Skills)** | 56 battle-tested PM skills — PRDs, discovery, strategy, roadmaps. | ![](https://img.shields.io/github/stars/deanpeters/Product-Manager-Skills?style=flat&label=) |
+
+<sub>[⬆ Back to top](#best-claude-skills)</sub>
+
+<a id="productivity--meta"></a>
+
+## 🧰 Productivity & Meta
+
+_Save tokens, manage context, and supercharge your agent._
+
+| Skill | What it does | ⭐ |
+|---|---|---|
+| **[caveman](https://github.com/JuliusBrussee/caveman)** | Cuts output tokens ~60% by making the agent talk terse — code/errors untouched. | ![](https://img.shields.io/github/stars/JuliusBrussee/caveman?style=flat&label=) |
+| **[skills — find-skills](https://github.com/vercel-labs/skills)** | The `npx skills` CLI by Vercel — find, install, and manage agent skills from GitHub. | ![](https://img.shields.io/github/stars/vercel-labs/skills?style=flat&label=) |
+| **[Claude Video — watch](https://github.com/bradautomates/claude-video)** | `/watch` any video — downloads, extracts frames, transcribes, hands it to Claude. | ![](https://img.shields.io/github/stars/bradautomates/claude-video?style=flat&label=) |
+| **[CLAUDE.md Management](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management)** | Official plugin to audit, improve, and keep CLAUDE.md project memory current. | ![](https://img.shields.io/github/stars/anthropics/claude-plugins-official?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 

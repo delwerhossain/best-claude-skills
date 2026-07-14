@@ -18,6 +18,7 @@ License: MIT (catalog only; each listed skill keeps its own license)
 - Sales: AI Sales Team — prospect research, qualification, outreach, proposals. https://github.com/zubair-trabzada/ai-sales-team-claude
 - Security & DevOps: wshobson/agents — DevOps, SRE, and security subagents. https://github.com/wshobson/agents
 - Product / Ops: alirezarezvani/claude-skills — 355 product, ops, and advisory skills. https://github.com/alirezarezvani/claude-skills
+- Productivity & Meta: caveman — cut output tokens ~60% while keeping technical accuracy. https://github.com/JuliusBrussee/caveman
 
 ## Notes
 

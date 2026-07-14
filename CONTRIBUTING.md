@@ -17,7 +17,7 @@ Thanks for helping build the best sector-by-sector skills directory.
 
 ## Sectors
 
-💻 Developers · 🎨 Designers · 📣 Marketing · 📱 Social Media · 💰 Finance · 🏪 Small Business · ⚖️ Legal · 📊 Data & Analytics · 🤝 Sales · 🔒 Security & DevOps · 📦 Product / Ops
+💻 Developers · 🎨 Designers · 📣 Marketing · 📱 Social Media · 💰 Finance · 🏪 Small Business · ⚖️ Legal · 📊 Data & Analytics · 🤝 Sales · 🔒 Security & DevOps · 📦 Product / Ops · 🧰 Productivity & Meta
 
 Proposing a **new** sector? Open an issue first so we can agree on it.
 
