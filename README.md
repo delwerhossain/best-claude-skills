@@ -4,14 +4,24 @@
 
 > **The best AI agent skills, sector by sector — top picks per job, with official links + live star counts.**
 
-A curated, open-source directory of the best [Claude](https://claude.com) & AI agent **skills** (`SKILL.md` packages), organized like a company. Ranked by real GitHub stars. Every entry links to its **official source** — nothing is copied here.
+<p align="center">
+  <img src="assets/org-chart.svg" alt="best-claude-skills — the best Claude AI agent skills organized like a company org chart, by department">
+</p>
+
+A curated, open-source directory of the best [Claude](https://claude.com) & AI agent **skills, plugins & tools** (`SKILL.md` packages, MCP servers, and plugins), organized like a company. Ranked by real GitHub stars. Every entry links to its **official source** — nothing is copied here.
+
+⭐ **[Star this repo](https://github.com/delwerhossain/best-claude-skills)** to bookmark it and help others find the best skills fast.
 
 <p>
+  <a href="https://github.com/delwerhossain/best-claude-skills/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/delwerhossain/best-claude-skills?style=flat"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
-  <img alt="Curated" src="https://img.shields.io/badge/Curated-yes-brightgreen.svg">
+  <img alt="Sectors" src="https://img.shields.io/badge/Sectors-11-blueviolet.svg">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-orange.svg"></a>
-  <img alt="Sectors" src="https://img.shields.io/badge/Sectors-7-blueviolet.svg">
 </p>
+
+**Why this list?** Not another 1000-link dump. **One honest, star-ranked pick per job** — hand-checked, official links only, so you find the right skill in seconds.
+
+> ⚠️ **Safety:** Skills can run code in your environment. A [Snyk study](https://snyk.io/) found ~13% of community skills had critical flaws. **Install only from sources you trust** — prefer official/high-star repos and read the `SKILL.md` first.
 
 ---
 
@@ -28,6 +38,12 @@ A curated, open-source directory of the best [Claude](https://claude.com) & AI a
     <td align="center"><a href="#finance"><b>💰<br>Finance</b></a></td>
     <td align="center"><a href="#small-business"><b>🏪<br>Small Business</b></a></td>
     <td align="center"><a href="#legal"><b>⚖️<br>Legal</b></a></td>
+    <td align="center"><a href="#data--analytics"><b>📊<br>Data</b></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#sales"><b>🤝<br>Sales</b></a></td>
+    <td align="center"><a href="#security--devops"><b>🔒<br>Security/DevOps</b></a></td>
+    <td align="center"><a href="#product"><b>📦<br>Product</b></a></td>
     <td align="center"><a href="#bigger-lists"><b>➕<br>Bigger lists</b></a></td>
   </tr>
 </table>
@@ -47,7 +63,9 @@ _Ship software faster and cleaner._
 | **[Superpowers](https://github.com/obra/superpowers)** | Battle-tested workflow skills — TDD, debugging, brainstorming, planning. | ![](https://img.shields.io/github/stars/obra/superpowers?style=flat&label=) |
 | **[Anthropic Skills](https://github.com/anthropics/skills)** | Official bundle: Skill Creator, MCP Builder, Webapp Testing, and more. | ![](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=) |
 | **[claude-mem](https://github.com/thedotmack/claude-mem)** | Persistent memory across sessions — captures, compresses, re-injects context. | ![](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=) |
-| **[Context7](https://github.com/upstash/context7)** | Pulls up-to-date, version-correct library docs into the agent. | ![](https://img.shields.io/github/stars/upstash/context7?style=flat&label=) |
+| **[Context7](https://github.com/upstash/context7)** | MCP that pulls up-to-date, version-correct library docs into the agent. | ![](https://img.shields.io/github/stars/upstash/context7?style=flat&label=) |
+| **[wshobson/agents](https://github.com/wshobson/agents)** | Huge collection of specialized subagents for coding workflows. | ![](https://img.shields.io/github/stars/wshobson/agents?style=flat&label=) |
+| **[Vercel agent-skills](https://github.com/vercel-labs/agent-skills)** | React, Next.js, and web-design best-practice skills from Vercel. | ![](https://img.shields.io/github/stars/vercel-labs/agent-skills?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
@@ -59,10 +77,10 @@ _UI, UX, and brand craft._
 
 | Skill | What it does | ⭐ |
 |---|---|---|
+| **[Frontend Design + Brand (Anthropic)](https://github.com/anthropics/skills)** | Official skills for distinctive UI and on-brand output. | ![](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=) |
 | **[shadcn/ui](https://github.com/shadcn-ui/ui)** | Component system + skill for accessible, themeable interfaces. | ![](https://img.shields.io/github/stars/shadcn-ui/ui?style=flat&label=) |
 | **[UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | Design intelligence: 50+ styles, 161 palettes, font pairings, UX rules. | ![](https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat&label=) |
 | **[Taste](https://github.com/Leonxlnx/taste-skill)** | Adjustable "premium, anti-slop, motion-first" frontend design suite. | ![](https://img.shields.io/github/stars/Leonxlnx/taste-skill?style=flat&label=) |
-| **[Frontend Design + Brand Guidelines](https://github.com/anthropics/skills)** | Official Anthropic skills for distinctive UI and on-brand output. | ![](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
@@ -134,6 +152,58 @@ _Contracts, NDAs, and compliance._
 | **[Claude Legal Skill](https://github.com/evolsb/claude-legal-skill)** | CUAD risk detection, market benchmarks, lawyer-ready redlines. | ![](https://img.shields.io/github/stars/evolsb/claude-legal-skill?style=flat&label=) |
 
 > ⚠️ Legal skills produce drafts for attorney review — not legal advice.
+
+<sub>[⬆ Back to top](#best-claude-skills)</sub>
+
+<a id="data--analytics"></a>
+
+## 📊 Data & Analytics
+
+_Analysis, dashboards, and reporting._
+
+| Skill | What it does | ⭐ |
+|---|---|---|
+| **[Scientific Skills](https://github.com/K-Dense-AI/claude-scientific-skills)** | 140 skills for data analysis and research (Python scientific stack). (MIT) | ![](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills?style=flat&label=) |
+| **[Claude Data Analysis](https://github.com/liangdabiao/claude-data-analysis)** | Data-analysis platform with 6 specialized sub-agents. (MIT) | ![](https://img.shields.io/github/stars/liangdabiao/claude-data-analysis?style=flat&label=) |
+
+<sub>[⬆ Back to top](#best-claude-skills)</sub>
+
+<a id="sales"></a>
+
+## 🤝 Sales
+
+_Prospecting, outreach, and CRM._
+
+| Skill | What it does | ⭐ |
+|---|---|---|
+| **[AI Sales Team](https://github.com/zubair-trabzada/ai-sales-team-claude)** | Research, qualify (BANT/MEDDIC), outreach, proposals — 14 skills, 5 agents. | ![](https://img.shields.io/github/stars/zubair-trabzada/ai-sales-team-claude?style=flat&label=) |
+| **[Sales Skills (louisblythe)](https://github.com/louisblythe/Sales-Skills)** | Human selling frameworks — discovery, objection handling, closing. | ![](https://img.shields.io/github/stars/louisblythe/Sales-Skills?style=flat&label=) |
+| **[sales-skills/sales](https://github.com/sales-skills/sales)** | GTM toolkit — CRM, outbound, enrichment, email + influencer marketing. | ![](https://img.shields.io/github/stars/sales-skills/sales?style=flat&label=) |
+
+<sub>[⬆ Back to top](#best-claude-skills)</sub>
+
+<a id="security--devops"></a>
+
+## 🔒 Security & DevOps
+
+_Hardening, CI/CD, and reliability._
+
+| Skill | What it does | ⭐ |
+|---|---|---|
+| **[wshobson/agents](https://github.com/wshobson/agents)** | DevOps, SRE, and security subagents — CI/CD, IaC, OWASP, k8s hardening. | ![](https://img.shields.io/github/stars/wshobson/agents?style=flat&label=) |
+| **[Anthropic Skills — security-review](https://github.com/anthropics/skills)** | Official skill for app-level security review (secrets, injection, XSS). | ![](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=) |
+
+<sub>[⬆ Back to top](#best-claude-skills)</sub>
+
+<a id="product"></a>
+
+## 📦 Product / Ops
+
+_Discovery, roadmaps, and operations._
+
+| Skill | What it does | ⭐ |
+|---|---|---|
+| **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** | 355 skills — product, ops, C-level advisory, compliance, research. | ![](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 

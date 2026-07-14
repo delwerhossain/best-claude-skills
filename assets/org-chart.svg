@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 372" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect x="0" y="0" width="1040" height="372" rx="16" fill="#0d1117"/>
+  <text x="520" y="36" text-anchor="middle" fill="#f0f6fc" font-size="26" font-weight="700">best-claude-skills</text>
+  <text x="520" y="60" text-anchor="middle" fill="#8b949e" font-size="14">The best AI agent skills — organized like a company, one pick per job</text>
+
+  <!-- CEO -->
+  <rect x="420" y="80" width="200" height="44" rx="10" fill="#6e40c9"/>
+  <text x="520" y="107" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">👤 You — CEO</text>
+
+  <!-- connectors -->
+  <line x1="520" y1="124" x2="520" y2="150" stroke="#30363d" stroke-width="2"/>
+  <line x1="135" y1="150" x2="885" y2="150" stroke="#30363d" stroke-width="2"/>
+  <line x1="135" y1="150" x2="135" y2="168" stroke="#30363d" stroke-width="2"/>
+  <line x1="385" y1="150" x2="385" y2="168" stroke="#30363d" stroke-width="2"/>
+  <line x1="635" y1="150" x2="635" y2="168" stroke="#30363d" stroke-width="2"/>
+  <line x1="885" y1="150" x2="885" y2="168" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Row A -->
+  <rect x="20"  y="168" width="230" height="48" rx="10" fill="#1f6feb"/><text x="135" y="197" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">💻 Developers</text>
+  <rect x="270" y="168" width="230" height="48" rx="10" fill="#db61a2"/><text x="385" y="197" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🎨 Designers</text>
+  <rect x="520" y="168" width="230" height="48" rx="10" fill="#fb8500"/><text x="635" y="197" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">📣 Marketing</text>
+  <rect x="770" y="168" width="230" height="48" rx="10" fill="#3fb950"/><text x="885" y="197" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">📱 Social Media</text>
+
+  <!-- Row B -->
+  <rect x="20"  y="232" width="230" height="48" rx="10" fill="#d29922"/><text x="135" y="261" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">💰 Finance</text>
+  <rect x="270" y="232" width="230" height="48" rx="10" fill="#a371f7"/><text x="385" y="261" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🏪 Small Business</text>
+  <rect x="520" y="232" width="230" height="48" rx="10" fill="#f85149"/><text x="635" y="261" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">⚖️ Legal</text>
+  <rect x="770" y="232" width="230" height="48" rx="10" fill="#17a2b8"/><text x="885" y="261" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">📊 Data &amp; Analytics</text>
+
+  <!-- Row C -->
+  <rect x="20"  y="296" width="230" height="48" rx="10" fill="#2ea043"/><text x="135" y="325" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🤝 Sales</text>
+  <rect x="270" y="296" width="230" height="48" rx="10" fill="#6e7681"/><text x="385" y="325" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">🔒 Security &amp; DevOps</text>
+  <rect x="520" y="296" width="230" height="48" rx="10" fill="#bc8cff"/><text x="635" y="325" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">📦 Product</text>
+  <rect x="770" y="296" width="230" height="48" rx="10" fill="#30363d"/><text x="885" y="325" text-anchor="middle" fill="#c9d1d9" font-size="14" font-weight="600">➕ Bigger lists</text>
+</svg>
