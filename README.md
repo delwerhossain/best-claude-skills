@@ -27,23 +27,28 @@ A curated, open-source directory of the best [Claude](https://claude.com) & AI a
 
 ### ⚡ Jump to your sector
 
-<p align="center">
-  <a href="#developers"><img alt="Developers" src="https://img.shields.io/badge/💻_Developers-1f6feb?style=for-the-badge"></a>
-  <a href="#designers"><img alt="Designers" src="https://img.shields.io/badge/🎨_Designers-db61a2?style=for-the-badge"></a>
-  <a href="#marketing"><img alt="Marketing" src="https://img.shields.io/badge/📣_Marketing-fb8500?style=for-the-badge"></a>
-  <a href="#social-media"><img alt="Social Media" src="https://img.shields.io/badge/📱_Social_Media-3fb950?style=for-the-badge"></a>
-  <a href="#finance"><img alt="Finance" src="https://img.shields.io/badge/💰_Finance-d29922?style=for-the-badge"></a>
-  <a href="#small-business"><img alt="Small Business" src="https://img.shields.io/badge/🏪_Small_Business-a371f7?style=for-the-badge"></a>
-  <a href="#legal"><img alt="Legal" src="https://img.shields.io/badge/⚖️_Legal-f85149?style=for-the-badge"></a>
-  <a href="#data--analytics"><img alt="Data" src="https://img.shields.io/badge/📊_Data-17a2b8?style=for-the-badge"></a>
-  <a href="#sales"><img alt="Sales" src="https://img.shields.io/badge/🤝_Sales-2ea043?style=for-the-badge"></a>
-  <a href="#security--devops"><img alt="Security and DevOps" src="https://img.shields.io/badge/🔒_Security_&amp;_DevOps-6e7681?style=for-the-badge"></a>
-  <a href="#product"><img alt="Product" src="https://img.shields.io/badge/📦_Product-bc8cff?style=for-the-badge"></a>
-  <a href="#productivity--meta"><img alt="Productivity" src="https://img.shields.io/badge/🧰_Productivity-e3b341?style=for-the-badge"></a>
-</p>
-<p align="center">
-  <a href="#bigger-lists"><img alt="Bigger lists" src="https://img.shields.io/badge/➕_Bigger_lists-30363d?style=for-the-badge"></a>
-</p>
+<table align="center">
+<tr>
+<td align="center"><a href="#developers"><img alt="Developers" src="https://img.shields.io/badge/💻_Developers-1f6feb?style=for-the-badge"></a></td>
+<td align="center"><a href="#designers"><img alt="Designers" src="https://img.shields.io/badge/🎨_Designers-db61a2?style=for-the-badge"></a></td>
+<td align="center"><a href="#marketing"><img alt="Marketing" src="https://img.shields.io/badge/📣_Marketing-fb8500?style=for-the-badge"></a></td>
+<td align="center"><a href="#social-media"><img alt="Social Media" src="https://img.shields.io/badge/📱_Social_Media-3fb950?style=for-the-badge"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="#finance"><img alt="Finance" src="https://img.shields.io/badge/💰_Finance-d29922?style=for-the-badge"></a></td>
+<td align="center"><a href="#small-business"><img alt="Small Business" src="https://img.shields.io/badge/🏪_Small_Business-a371f7?style=for-the-badge"></a></td>
+<td align="center"><a href="#legal"><img alt="Legal" src="https://img.shields.io/badge/⚖️_Legal-f85149?style=for-the-badge"></a></td>
+<td align="center"><a href="#data--analytics"><img alt="Data" src="https://img.shields.io/badge/📊_Data-17a2b8?style=for-the-badge"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="#sales"><img alt="Sales" src="https://img.shields.io/badge/🤝_Sales-2ea043?style=for-the-badge"></a></td>
+<td align="center"><a href="#security--devops"><img alt="Security and DevOps" src="https://img.shields.io/badge/🔒_Security_&amp;_DevOps-6e7681?style=for-the-badge"></a></td>
+<td align="center"><a href="#product"><img alt="Product" src="https://img.shields.io/badge/📦_Product-bc8cff?style=for-the-badge"></a></td>
+<td align="center"><a href="#productivity--meta"><img alt="Productivity" src="https://img.shields.io/badge/🧰_Productivity-e3b341?style=for-the-badge"></a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Or browse the <a href="#bigger-lists">➕ bigger lists</a> for 1000+ more.</sub></p>
 
 **How to use:** find your sector → click a skill → open its official page → install/read there. ⭐ = live GitHub stars (top of each table = the pick).
 
