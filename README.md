@@ -61,6 +61,7 @@ _Ship software faster and cleaner._
 | Skill | What it does | ⭐ |
 |---|---|---|
 | **[Superpowers](https://github.com/obra/superpowers)** | Battle-tested workflow skills — TDD, debugging, brainstorming, planning. | ![](https://img.shields.io/github/stars/obra/superpowers?style=flat&label=) |
+| **[Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills)** | Karpathy's coding-agent rules (a `CLAUDE.md`): don't over-engineer, verify, state assumptions. | ![](https://img.shields.io/github/stars/multica-ai/andrej-karpathy-skills?style=flat&label=) |
 | **[Anthropic Skills](https://github.com/anthropics/skills)** | Official bundle: Skill Creator, MCP Builder, Webapp Testing, and more. | ![](https://img.shields.io/github/stars/anthropics/skills?style=flat&label=) |
 | **[claude-mem](https://github.com/thedotmack/claude-mem)** | Persistent memory across sessions — captures, compresses, re-injects context. | ![](https://img.shields.io/github/stars/thedotmack/claude-mem?style=flat&label=) |
 | **[Context7](https://github.com/upstash/context7)** | MCP that pulls up-to-date, version-correct library docs into the agent. | ![](https://img.shields.io/github/stars/upstash/context7?style=flat&label=) |
@@ -93,7 +94,9 @@ _Copy, SEO, and demand generation._
 | Skill | What it does | ⭐ |
 |---|---|---|
 | **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** | CRO, copywriting, SEO, analytics, growth engineering. | ![](https://img.shields.io/github/stars/coreyhaines31/marketingskills?style=flat&label=) |
+| **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** | Full SEO suite — audits, technical SEO, schema, GEO/AI-search, content briefs. | ![](https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat&label=) |
 | **[Web Quality / SEO](https://github.com/addyosmani/web-quality-skills)** | SEO and web-quality auditing, by Addy Osmani. | ![](https://img.shields.io/github/stars/addyosmani/web-quality-skills?style=flat&label=) |
+| **[claude-blog](https://github.com/AgriciDaniel/claude-blog)** | Blog content pipeline — research → outline → write → optimize, SEO + AI-citation tuned. | ![](https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
@@ -204,6 +207,7 @@ _Discovery, roadmaps, and operations._
 | Skill | What it does | ⭐ |
 |---|---|---|
 | **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** | 355 skills — product, ops, C-level advisory, compliance, research. | ![](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=flat&label=) |
+| **[Product Manager Skills](https://github.com/deanpeters/Product-Manager-Skills)** | 56 battle-tested PM skills — PRDs, discovery, strategy, roadmaps. | ![](https://img.shields.io/github/stars/deanpeters/Product-Manager-Skills?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
