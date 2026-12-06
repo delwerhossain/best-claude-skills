@@ -114,6 +114,7 @@ _Posts, reels, and thumbnails._
 | **[Social Media Skills](https://github.com/charlie947/social-media-skills)** | Charlie Hills' full content system — voice builder + per-channel writers. | ![](https://img.shields.io/github/stars/charlie947/social-media-skills?style=flat&label=) |
 | **[Social AI Team](https://github.com/stevenflanagan1/social-ai-team)** | A complete SMB social team: brand, calendar, captions, creative, review. | ![](https://img.shields.io/github/stars/stevenflanagan1/social-ai-team?style=flat&label=) |
 | **[Create Viral Content](https://github.com/aaaronmiller/create-viral-content)** | Auto-generates hooks + posts for Reddit, X, LinkedIn, TikTok. | ![](https://img.shields.io/github/stars/aaaronmiller/create-viral-content?style=flat&label=) |
+| **[Giky Static-to-Motion Planner](https://github.com/shisan12323/giky-api-visual-planner/tree/main/skills/giky-social-static-to-motion)** | Plans a short vertical clip from an approved still and estimates generation cost before approval. | ![](https://img.shields.io/github/stars/shisan12323/giky-api-visual-planner?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
