@@ -185,6 +185,7 @@ _Prospecting, outreach, and CRM._
 | **[AI Sales Team](https://github.com/zubair-trabzada/ai-sales-team-claude)** | Research, qualify (BANT/MEDDIC), outreach, proposals — 14 skills, 5 agents. | ![](https://img.shields.io/github/stars/zubair-trabzada/ai-sales-team-claude?style=flat&label=) |
 | **[Sales Skills (louisblythe)](https://github.com/louisblythe/Sales-Skills)** | Human selling frameworks — discovery, objection handling, closing. | ![](https://img.shields.io/github/stars/louisblythe/Sales-Skills?style=flat&label=) |
 | **[sales-skills/sales](https://github.com/sales-skills/sales)** | GTM toolkit — CRM, outbound, enrichment, email + influencer marketing. | ![](https://img.shields.io/github/stars/sales-skills/sales?style=flat&label=) |
+| **[Leadsets Skills](https://github.com/leadsets/leadsets-skills)** | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo (paid plans; fair-use rate limits apply). | ![](https://img.shields.io/github/stars/leadsets/leadsets-skills?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
