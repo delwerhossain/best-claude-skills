@@ -171,6 +171,7 @@ _Analysis, dashboards, and reporting._
 |---|---|---|
 | **[Scientific Skills](https://github.com/K-Dense-AI/claude-scientific-skills)** | 140 skills for data analysis and research (Python scientific stack). (MIT) | ![](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills?style=flat&label=) |
 | **[Claude Data Analysis](https://github.com/liangdabiao/claude-data-analysis)** | Data-analysis platform with 6 specialized sub-agents. (MIT) | ![](https://img.shields.io/github/stars/liangdabiao/claude-data-analysis?style=flat&label=) |
+| **[Salary Research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research)** | Compares advertised pay by currency and period, keeping one-sided offers out of median ranges. | ![](https://img.shields.io/github/stars/thejobsapi/skills?style=flat&label=) |
 
 <sub>[⬆ Back to top](#best-claude-skills)</sub>
 
